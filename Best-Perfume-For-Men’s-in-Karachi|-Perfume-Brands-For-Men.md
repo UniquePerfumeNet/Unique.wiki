@@ -1,4 +1,4 @@
-**Unique-Perfume-Net** has a large top variety of  from the world most popular company’s perfume brands. In one step find the 100% excellent **original fragrance** up to 80% off for your most beautiful occasion. Get free and fast shipping on all.
+**Unique-Perfume-Net** has a large top variety of **Men and Women Perfumes** from the world most popular company’s perfume brands. In one step find the 100% excellent **original fragrance** up to 80% off for your most beautiful occasion. Get free and fast shipping on all.
 
 The perfumes known as "greenness" perfumes have a flawless sweet-smelling aroma originating from the quintessence of at least one herbs: lavender, rosemary, sage...
 
